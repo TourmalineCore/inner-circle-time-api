@@ -29,6 +29,7 @@ internal class AssignmentsApi : IAssignmentsApi
             new ProjectDto { Id = 20, Name = "Sales" },
             new ProjectDto { Id = 21, Name = "L4" },
             new ProjectDto { Id = 22, Name = "Koala" },
+            new ProjectDto { Id = 23, Name = "Amir" },
         };
 
     // for now it is implemented as a mock but later it will be an internal request to assignments-api
